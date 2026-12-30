@@ -1,0 +1,8 @@
+path: ai/data
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: tree
+  1: stump
+  2: sapling
